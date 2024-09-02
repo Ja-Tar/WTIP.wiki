@@ -1,1 +1,1 @@
-Welcome to the WTIP wiki!
+Witaj na WTIP wiki!
