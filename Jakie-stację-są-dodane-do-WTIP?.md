@@ -7,3 +7,4 @@ _(zaznaczenie oznacza, że są z dodanym układem peronów)_
 - [x] Łapanów
 - [x] Czermin
 - [x] Hetmanice
+- [x] LCS Byki
