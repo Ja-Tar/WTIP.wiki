@@ -8,3 +8,4 @@ _(zaznaczenie oznacza, że są z dodanym układem peronów)_
 - [x] Czermin
 - [x] Hetmanice
 - [x] LCS Byki
+- [x] Tarkowice
