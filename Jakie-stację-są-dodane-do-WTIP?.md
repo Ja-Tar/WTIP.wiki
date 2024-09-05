@@ -9,3 +9,4 @@ _(zaznaczenie oznacza, że są z dodanym układem peronów)_
 - [x] Hetmanice
 - [x] LCS Byki
 - [x] Tarkowice
+- [x] Głęboszów
