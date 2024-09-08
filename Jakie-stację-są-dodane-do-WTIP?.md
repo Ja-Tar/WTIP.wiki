@@ -1,8 +1,8 @@
-Aktualnie kilka stacji ma dodany układ peronów, możesz zaproponować dodanie danego układu za pomocą Issues.
-
+Aktualnie kilka scenerii ma dodany układ peronów, możesz zaproponować dodanie danego układu za pomocą Issues.
+Tak samo zgłaszaj pomysł na scenerię do dodania (tylko z przynajmniej przystankiem osobowym).
 
 ### Lista stacji:
-_(zaznaczenie oznacza, że są z dodanym układem peronów)_
+_(brak zaznaczenia oznacza, że dodawanie stacji jest w trakcie)_
 - [x] Testowo
 - [x] Łapanów
 - [x] Czermin
