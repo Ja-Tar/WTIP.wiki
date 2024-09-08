@@ -10,3 +10,14 @@ _(zaznaczenie oznacza, że są z dodanym układem peronów)_
 - [x] LCS Byki
 - [x] Tarkowice
 - [x] Głęboszów
+- [x] Biała Sudecka
+- [x] Wielichowo
+- [x] Lisków
+- [x] Orniki
+- [x] Pszczyna
+- [x] Tomaszów Mazowiecki
+- [x] Włoszczowa Północ
+- [x] Zakopane
+- [x] Zgierz
+- [x] Zielona Góra Główna
+- [x] Żory
