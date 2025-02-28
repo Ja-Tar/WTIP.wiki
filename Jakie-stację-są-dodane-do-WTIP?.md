@@ -21,3 +21,4 @@ _(brak zaznaczenia oznacza, że dodawanie stacji jest w trakcie)_
 - [x] Zgierz
 - [x] Zielona Góra Główna
 - [x] Żory
+- [x] Dobrzyniec
