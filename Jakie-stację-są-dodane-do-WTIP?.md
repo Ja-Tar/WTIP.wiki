@@ -22,3 +22,4 @@ _(brak zaznaczenia oznacza, że dodawanie stacji jest w trakcie)_
 - [x] Zielona Góra Główna
 - [x] Żory
 - [x] Dobrzyniec
+- [x] LCS Kleszczów
